@@ -1,3 +1,4 @@
+![Uploading Gemini_Generated_Image_d0cy48d0cy48d0cy.jpg…]()
 # Beverage Line Downtime Analysis
 
 **Program:** Digital Egypt Pioneers Initiative (DEPI)
