@@ -1,4 +1,4 @@
-<img width="2752" height="1536" alt="Final Infograph" src="https://github.com/user-attachments/assets/e47b730d-ccdb-46dc-b700-e5ec57e1664d" />
+<img width="2752" height="1536" alt="Current_Infograph" src="https://github.com/user-attachments/assets/297d845c-6da9-4b07-b319-69b52e190066" />
 
 # Beverage Line Downtime Analysis
 
