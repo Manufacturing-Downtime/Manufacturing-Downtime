@@ -53,4 +53,4 @@ The project follows a four-week schedule:
 | [Cleaning & Modeling Documentation](https://drive.google.com/file/d/1hWw6j58ALkrbdq8r21LBNeE6EHhhZyW2/view?usp=sharing) | Power Query steps and data modeling (`.pdf`) |
 | [Business Analysis Questions](https://drive.google.com/file/d/1AhNVVFIZDFbtkBJPBGQ-dhVn5wrqayMX/view?usp=drive_link) | 10 analytical questions (`.pdf`) |
 | [Power BI Dashboard](https://drive.google.com/file/d/1GXvakc7QJ07fZXKJPmV3_M2YBDx_J73e/view?usp=sharing) | 4-page interactive report (`.pbix`) |
-| Final Presentation | _Pending_ |
+| [Final Presentation](https://docs.google.com/presentation/d/1aiS7hbD37O7h67WD_lI6BKi_xXu2dtmx/) | _Pending_ |
