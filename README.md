@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1c9yp58EAxYIdmilzdisG_Sj0-2kK8i_M/view?usp=drive_link">
-    <img src="https://img.shields.io/badge/PROJECT_VIDEO-WATCH_NOW-E53935?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1F2328" alt="Watch the Project Video" height="56" />
+    <img src="https://img.shields.io/badge/DEMO_VIDEO-WATCH_NOW-E53935?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1F2328" alt="Watch the Project Video" height="56" />
   </a>
 </p>
 
