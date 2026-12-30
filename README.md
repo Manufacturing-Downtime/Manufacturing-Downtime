@@ -1,6 +1,10 @@
 <img width="2752" height="1536" alt="Current_Infograph" src="https://github.com/user-attachments/assets/297d845c-6da9-4b07-b319-69b52e190066" />
 
-> 🎬 **[Watch the Project Video](https://drive.google.com/file/d/1c9yp58EAxYIdmilzdisG_Sj0-2kK8i_M/view?usp=drive_link)**
+<p align="center">
+  <a href="https://drive.google.com/file/d/1c9yp58EAxYIdmilzdisG_Sj0-2kK8i_M/view?usp=drive_link">
+    <img src="https://img.shields.io/badge/%E2%96%B6_Watch_the_Project_Video-E53935?style=for-the-badge" alt="Watch the Project Video" height="40" />
+  </a>
+</p>
 
 # Beverage Line Downtime Analysis
 
