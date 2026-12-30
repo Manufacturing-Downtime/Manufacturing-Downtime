@@ -2,9 +2,10 @@
 
 <p align="center">
   <a href="https://drive.google.com/file/d/1c9yp58EAxYIdmilzdisG_Sj0-2kK8i_M/view?usp=drive_link">
-    <img src="https://img.shields.io/badge/%E2%96%B6_Watch_the_Project_Video-E53935?style=for-the-badge" alt="Watch the Project Video" height="40" />
+    <img src="https://img.shields.io/badge/PROJECT_VIDEO-WATCH_NOW-E53935?style=for-the-badge&logo=youtube&logoColor=white&labelColor=1F2328" alt="Watch the Project Video" height="56" />
   </a>
 </p>
+
 
 # Beverage Line Downtime Analysis
 
